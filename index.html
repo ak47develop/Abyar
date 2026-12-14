@@ -937,7 +937,7 @@ body.dark .mbtn.secondary{background:var(--surf-soft);color:var(--ink);}
 </head>
 <body>
 <div id="splash" aria-hidden="true">
-  <img class="splashLogo" src="loading.png" alt="" onerror="this.style.display='none'">
+  <img class="splashLogo" src="Loading.png" alt="" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='loading.png';}else{this.style.display='none';}">
   <div class="splashName">آبیار</div>
   <div class="splashSub">مدیریت هوشمند آبیاری باغ</div>
   <div class="splashBar"><i></i></div>
@@ -969,7 +969,7 @@ body.dark .mbtn.secondary{background:var(--surf-soft);color:var(--ink);}
     <div id="onboardOverlay" class="hidden"></div>
     <div id="authGateOverlay" class="hidden">
       <div id="authGateBox">
-        <div id="authGateLogo">🌿</div>
+        <div id="authGateLogo"><img src="image2.png" alt="" onerror="this.outerHTML='🌿'" style="width:100%;height:100%;object-fit:contain;padding:10px;box-sizing:border-box;"></div>
         <h2>اپلیکیشن آبیار</h2>
         <p>برای همگام‌سازی نقشهٔ باغتان با حساب گوگل خود وارد شوید.</p>
         <div id="googleBtnContainer"></div>
